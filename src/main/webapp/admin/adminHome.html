@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Home</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f4f6f9;
+        }
+
+        nav {
+            background-color: #1f2937;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            margin-right: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .stats {
+            display: flex;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .stat-box {
+            background-color: #2563eb;
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            width: 200px;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .stat-box:hover {
+            background-color: #1e40af;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="/swii/AdminServlet">Dashboard</a>
+    <a href="/swii/admin/addRestaurant.html">Add Restaurant</a>
+    <a href="/swii/admin/viewRestaurants.html">View Restaurants</a>
+    <a href="/swii/admin/viewOrders.html">View Orders</a>
+    <a href="/swii/LogoutServlet">Logout</a>
+</nav>
+
+<div class="container">
+    <h2>Welcome Admin 👋</h2>
+
+    <div class="stats">
+        <a class="stat-box" href="/swii/admin/viewRestaurants.html">
+            Restaurants
+        </a>
+
+        <a class="stat-box" href="/swii/admin/viewOrders.html">
+            Orders
+        </a>
+
+        <a class="stat-box" href="#">
+            Users
+        </a>
+    </div>
+</div>
+
+</body>
+</html>
